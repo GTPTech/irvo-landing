@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="IRVO — Check in on the people you love with a single tap. Share your ETA, ask where loved ones are, all in one place." />
-  <title>IRVO — Connect. Quick. Care.</title>
+  <meta name="description" content="IRVO. Check in on the people you love with a single tap. Share your ETA, ask where loved ones are, all in one place." />
+  <title>IRVO: Connect. Quick. Care.</title>
 
   <!-- Canonical -->
   <link rel="canonical" href="https://gtptech.github.io/irvo-landing/" />
@@ -22,7 +22,7 @@
     "@context": "https://schema.org",
     "@type": "MobileApplication",
     "name": "IRVO",
-    "description": "Check in on the people you love with a single tap. Share your ETA, ask where loved ones are — all in one place.",
+    "description": "Check in on the people you love with a single tap. Share your ETA, ask where loved ones are, all in one place.",
     "operatingSystem": "iOS, Android",
     "applicationCategory": "SocialNetworkingApplication",
     "offers": {
@@ -38,8 +38,8 @@
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://gtptech.github.io/irvo-landing/" />
-  <meta property="og:title" content="IRVO — Connect. Quick. Care." />
-  <meta property="og:description" content="Check in on the people you love with a single tap. Share your ETA, ask where loved ones are — all in one place." />
+  <meta property="og:title" content="IRVO: Connect. Quick. Care." />
+  <meta property="og:description" content="Check in on the people you love with a single tap. Share your ETA, ask where loved ones are, all in one place." />
   <meta property="og:image" content="https://gtptech.github.io/irvo-landing/assets/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -48,8 +48,8 @@
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="IRVO — Connect. Quick. Care." />
-  <meta name="twitter:description" content="Check in on the people you love with a single tap. Share your ETA, ask where loved ones are — all in one place." />
+  <meta name="twitter:title" content="IRVO: Connect. Quick. Care." />
+  <meta name="twitter:description" content="Check in on the people you love with a single tap. Share your ETA, ask where loved ones are, all in one place." />
   <meta name="twitter:image" content="https://gtptech.github.io/irvo-landing/assets/og-image.png" />
 
   <!-- Fonts -->
@@ -136,7 +136,8 @@
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
       font-size: var(--text-base);
       color: var(--color-text-primary);
-      background: var(--color-bg);
+      background: linear-gradient(180deg, #FFFFFF 0%, #FAF7FF 100%);
+      background-attachment: fixed;
       line-height: 1.6;
       -webkit-font-smoothing: antialiased;
       overflow-x: hidden; /* prevent horizontal bleed at all viewport widths */
@@ -171,7 +172,7 @@
       width: 100%;
       max-width: var(--max-content);
       margin: 0 auto;
-      padding: 0 var(--space-6); /* 24px on mobile — enough breathing room on 375px */
+      padding: 0 var(--space-6); /* 24px on mobile, enough breathing room on 375px */
     }
     @media (min-width: 768px) {
       .container { padding: 0 var(--space-8); }
@@ -272,7 +273,10 @@
        HERO
     ============================================================ */
     .hero {
-      background: linear-gradient(135deg, #7B3FD4 0%, #9B59F5 45%, #B07EF8 100%);
+      background:
+        radial-gradient(115% 85% at 88% 8%, rgba(190,150,252,0.55) 0%, transparent 55%),
+        radial-gradient(100% 85% at 8% 100%, rgba(96,40,180,0.60) 0%, transparent 60%),
+        linear-gradient(150deg, #6A30C4 0%, #7B3FD4 35%, #9B59F5 70%, #B07EF8 100%);
       min-height: 100vh;
       padding-top: var(--nav-height);
       display: flex;
@@ -383,7 +387,7 @@
       }
     }
 
-    /* Store buttons row wrapper — centres buttons and stacks note below */
+    /* Store buttons row wrapper: centres buttons and stacks note below */
     .hero__store-btns {
       display: flex;
       flex-direction: column;
@@ -614,7 +618,9 @@
 
     /* Purple section variants */
     .section--purple {
-      background: linear-gradient(135deg, #7B3FD4 0%, #9B59F5 100%);
+      background:
+        radial-gradient(90% 120% at 100% 0%, rgba(190,150,252,0.40) 0%, transparent 55%),
+        linear-gradient(150deg, #6E34C9 0%, #8B4DEF 55%, #A86FF6 100%);
     }
     .section--purple .section__eyebrow { color: rgba(255,255,255,0.75); }
     .section--purple .section__title { color: white; }
@@ -622,7 +628,7 @@
 
     .section--surface,
     .section--bg {
-      background: var(--color-surface);
+      background: linear-gradient(180deg, #FBF8FF 0%, #EFE7FF 100%);
     }
 
     /* ============================================================
@@ -1079,7 +1085,7 @@
       <div class="nav__inner">
 
         <!-- Logo -->
-        <a href="#" class="nav__logo" aria-label="IRVO — home">
+        <a href="#" class="nav__logo" aria-label="IRVO home">
           <img src="assets/logo-white.png" alt="IRVO" class="nav__logo-img" />
         </a>
 
@@ -1100,7 +1106,7 @@
     <!-- =========================================================
          HERO
     ========================================================= -->
-    <section class="hero" aria-label="Hero — IRVO app introduction">
+    <section class="hero" aria-label="Hero: IRVO app introduction">
       <div class="container">
         <div class="hero__inner">
 
@@ -1116,7 +1122,7 @@
             </h1>
 
             <p class="hero__sub hero-anim hero-anim-delay-2">
-              One tap to ask "Where are you?" — and get a real-time ETA back in seconds. IRVO makes checking in effortless for the whole family.
+              One tap to ask "Where are you?" and get a real-time ETA back in seconds. IRVO makes checking in effortless for the whole family.
             </p>
 
             <p class="hero__sub-secondary hero-anim hero-anim-delay-2">Because caring matters.</p>
@@ -1157,7 +1163,7 @@
             <div class="phone-frame">
               <div class="phone-frame__island" aria-hidden="true"></div>
               <div class="phone-screen">
-                <img src="assets/screen-contacts.png" alt="IRVO Contacts screen — a list of loved ones showing who is driving, walking, or yet to reply, each with their ETA" />
+                <img src="assets/screen-contacts.png" alt="IRVO Contacts screen: a list of loved ones showing who is driving, walking, or yet to reply, each with their ETA" />
               </div>
             </div>
           </div>
@@ -1188,7 +1194,7 @@
               </svg>
             </div>
             <h3 class="feature-card__title">Ask "Where Are You?"</h3>
-            <p class="feature-card__desc">Send a one-tap check-in to any contact. They get a gentle notification — no awkward calls, no long texts.</p>
+            <p class="feature-card__desc">Send a one-tap check-in to any contact. They get a gentle notification. No awkward calls, no long texts.</p>
           </li>
 
           <li class="feature-card fade-in fade-in-delay-2">
@@ -1201,7 +1207,7 @@
               </svg>
             </div>
             <h3 class="feature-card__title">Share Your ETA</h3>
-            <p class="feature-card__desc">Reply instantly — driving or walking — and share your real-time estimated arrival time with a single tap.</p>
+            <p class="feature-card__desc">Reply instantly, driving or walking, and share your real-time estimated arrival time with a single tap.</p>
           </li>
 
           <li class="feature-card fade-in fade-in-delay-3">
@@ -1319,7 +1325,7 @@
           <div class="screenshot-item" role="listitem">
             <div class="screenshot-phone" aria-label="Onboarding: Ask Where Are You?">
               <div class="screenshot-screen">
-                <img src="assets/screen-guide1.png" alt="IRVO onboarding — Ask Where Are You?" />
+                <img src="assets/screen-guide1.png" alt="IRVO onboarding: Ask Where Are You?" />
               </div>
             </div>
             <span class="screenshot-label">One-Tap Check-In</span>
@@ -1329,7 +1335,7 @@
           <div class="screenshot-item" role="listitem">
             <div class="screenshot-phone" aria-label="Onboarding: Share Your ETA">
               <div class="screenshot-screen">
-                <img src="assets/screen-guide2.png" alt="IRVO onboarding — Share Your ETA" />
+                <img src="assets/screen-guide2.png" alt="IRVO onboarding: Share Your ETA" />
               </div>
             </div>
             <span class="screenshot-label">Share Your ETA</span>
@@ -1422,7 +1428,7 @@
   </footer>
 
   <!-- ============================================================
-       JAVASCRIPT — Nav scroll + fade-in intersection observer
+       JAVASCRIPT: Nav scroll + fade-in intersection observer
   ============================================================ -->
   <script>
     // Navbar scroll state
@@ -1440,7 +1446,7 @@
     window.addEventListener('scroll', updateNav, { passive: true });
     updateNav();
 
-    // Intersection Observer — fade-in sections
+    // Intersection Observer: fade-in sections
     const fadeEls = document.querySelectorAll('.fade-in');
 
     const observer = new IntersectionObserver((entries) => {

@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="IRVO Support & Privacy Policy — Get help with IRVO and learn how we protect your data." />
-  <title>IRVO — Support & Privacy Policy</title>
+  <meta name="description" content="IRVO Support & Privacy Policy. Get help with IRVO and learn how we protect your data." />
+  <title>IRVO: Support & Privacy Policy</title>
 
   <!-- Canonical -->
   <link rel="canonical" href="https://gtptech.github.io/irvo-landing/support.html" />
@@ -19,7 +19,7 @@
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://gtptech.github.io/irvo-landing/support.html" />
-  <meta property="og:title" content="IRVO — Support & Privacy Policy" />
+  <meta property="og:title" content="IRVO: Support & Privacy Policy" />
   <meta property="og:description" content="Get help with IRVO and learn how we protect your data." />
   <meta property="og:image" content="https://gtptech.github.io/irvo-landing/assets/og-image.png" />
   <meta property="og:site_name" content="IRVO" />
@@ -833,7 +833,7 @@
               </svg>
             </summary>
             <div class="faq-item__answer">
-              <p>IRVO is currently available on iOS via the App Store. Android support is on our roadmap.</p>
+              <p>IRVO is available on both iPhone and Android. Download it free from the App Store on iOS, or from Google Play on Android.</p>
             </div>
           </details>
 
@@ -855,84 +855,74 @@
         </div>
 
         <div class="privacy__content">
-          <p class="privacy__updated"><strong>Last updated:</strong> March 26, 2026</p>
+          <p class="privacy__updated"><strong>Last updated:</strong> 09/10/2025</p>
 
-          <h2>1. Introduction</h2>
-          <p>GTP Labs ("we", "our", or "us") operates the IRVO mobile application (the "Service"). This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our Service.</p>
-          <p>By using IRVO, you agree to the collection and use of information in accordance with this policy. If you do not agree, please do not use the Service.</p>
+          <p>Thank you for using IRVO, a mobile application developed by Dato Co. Technologies to help you quickly check on the well-being of your contacts and share real-time location updates. Your privacy is essential to us, and this policy details the types of data we collect, how it is used, and your rights regarding your personal information. By using IRVO, you agree to the collection and use of information as described in this policy.</p>
 
-          <h2>2. Information We Collect</h2>
-
-          <h3>Information you provide</h3>
+          <h2>1. Information Collection and Use</h2>
+          <p>IRVO only collects data essential to its core functionality:</p>
           <ul>
-            <li><strong>Account information</strong> -- your name, phone number, and profile photo when you create an account.</li>
-            <li><strong>Contacts</strong> -- phone numbers of people you choose to connect with through IRVO.</li>
-            <li><strong>Messages and check-ins</strong> -- the content of check-in requests and responses you send through the app.</li>
+            <li><strong>Contacts access:</strong> IRVO requires permission to access your contacts to identify which of them have also installed IRVO. This is a temporary identification and does not result in any contact data being stored, shared, or used beyond this purpose. No data from your contacts is permanently stored in the app or our database.</li>
+            <li><strong>Location access:</strong> IRVO temporarily accesses your device location to enable GPS navigation and to let you share your current location with friends upon request. The location is processed ephemerally and is not stored on IRVO's servers. The app may store only the last known friend coordinate and calculated travel time locally on your device, to improve navigation accuracy and reduce data usage. This information never leaves your phone.</li>
+            <li><strong>User data:</strong> The only data IRVO stores permanently is the active user's identifier, which ensures app functionality and user-to-user communication.</li>
           </ul>
 
-          <h3>Information collected automatically</h3>
+          <h2>2. Permissions and Data Access</h2>
+          <p>To operate, IRVO requests the following permissions on your device:</p>
           <ul>
-            <li><strong>Location data</strong> -- your device location, only when you actively choose to share it with a contact. We do not collect background location data.</li>
-            <li><strong>Device information</strong> -- device type, operating system version, and unique device identifiers for push notification delivery.</li>
-            <li><strong>Usage data</strong> -- anonymous analytics about how you interact with the app (e.g. feature usage, session duration) to help us improve the Service.</li>
+            <li><strong>Contacts:</strong> Used solely to identify contacts who are also IRVO users.</li>
+            <li><strong>Location (GPS):</strong> Used only while the app is active, to calculate travel time and navigation routes and to let you send or receive location updates. The app does not collect, track, or store your continuous movement history. On iOS, location is requested as "While Using the App" only; IRVO never requests "Always" background location.</li>
+            <li><strong>Notifications:</strong> IRVO uses notifications to facilitate communication, letting you send and receive predefined or location-based messages. On iOS these are delivered through the Apple Push Notification service (APNs), and on Android through Firebase Cloud Messaging (FCM).</li>
+            <li><strong>Network access:</strong> Required for communication between users and for delivering notifications, so that IRVO's core functionality works seamlessly.</li>
+            <li><strong>Advertising identifier:</strong> On Android, IRVO requests the <code>com.google.android.gms.permission.AD_ID</code> permission to use a unique advertising identifier for aggregated analytics and performance tracking. On iOS, the equivalent identifier (the IDFA) is accessed only if you grant permission through Apple's App Tracking Transparency prompt. In both cases the identifier is used solely to understand app usage patterns and improve the experience. It is not used to track individual behavior outside the app, and it is never used for personalized advertising.</li>
           </ul>
 
-          <h2>3. How We Use Your Information</h2>
-          <p>We use the information we collect to:</p>
+          <h2>3. Location and Navigation Data</h2>
+          <p>IRVO includes a location-sharing and navigation feature that lets you request and receive GPS coordinates from your contacts to estimate travel time and direction. The following principles apply:</p>
           <ul>
-            <li>Provide, operate, and maintain the IRVO Service</li>
-            <li>Facilitate check-ins, ETA sharing, and location sharing between connected contacts</li>
-            <li>Send push notifications related to check-in requests and responses</li>
-            <li>Improve, personalize, and expand the Service</li>
-            <li>Communicate with you for customer support and updates</li>
-            <li>Detect and prevent fraud or technical issues</li>
+            <li>Location data is processed only while the app is active and visible on screen.</li>
+            <li>When you share your location, it is sent directly and securely to the requesting user. It is not stored or relayed through our servers.</li>
+            <li>IRVO may store the <strong>last known friend coordinate</strong> and the <strong>most recent calculated travel time</strong> in your device's local database, to improve responsiveness and accuracy. This data stays on your device and is automatically overwritten on the next update.</li>
+            <li>No continuous tracking or background location collection is performed.</li>
           </ul>
 
-          <h2>4. Sharing Your Information</h2>
-          <p>We do not sell your personal information. We may share your information only in the following circumstances:</p>
+          <h2>4. Aggregated Data Collection and Usage</h2>
+          <p>To improve performance and understand usage patterns, IRVO may collect aggregated, anonymized data that is periodically transmitted to external services. This data does not contain personal or identifiable information and is used only to enhance the app's performance, improve our services, and understand how the app is used at a broad level.</p>
+
+          <h2>5. Analytics and Third-Party Services</h2>
+          <p>IRVO integrates with third-party services to enhance functionality and the user experience. To better understand how the app is used, IRVO uses <strong>Google Analytics</strong> to collect and analyze interaction data. This helps us improve features, identify issues, and optimize the overall experience.</p>
+          <p>These third parties may collect certain non-identifiable information to support their services. Each has its own privacy policy that governs how it handles data. Please review the policies of these services:</p>
           <ul>
-            <li><strong>With your connected contacts</strong> -- your name, profile photo, and location (when you choose to share it) are visible to contacts you have accepted in IRVO.</li>
-            <li><strong>Service providers</strong> -- we use third-party services (such as Firebase by Google) to operate our infrastructure. These providers are bound by confidentiality agreements and only process data as necessary to provide their services.</li>
-            <li><strong>Legal requirements</strong> -- we may disclose your information if required to do so by law or in response to valid legal requests by public authorities.</li>
+            <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Play Services Privacy Policy</a></li>
+            <li><a href="https://firebase.google.com/policies/analytics" target="_blank" rel="noopener">Google Analytics for Firebase Privacy Policy</a></li>
+            <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Crashlytics Privacy Policy</a></li>
           </ul>
 
-          <h2>5. Data Storage and Security</h2>
-          <p>Your data is stored on secure servers provided by Google Firebase. We implement industry-standard security measures including encryption in transit (TLS) and at rest to protect your personal information.</p>
-          <p>While we strive to use commercially acceptable means to protect your data, no method of transmission over the Internet or method of electronic storage is 100% secure. We cannot guarantee absolute security.</p>
+          <h2>6. User Communication and Notifications</h2>
+          <p>IRVO uses notifications to facilitate communication, letting you send predefined queries, responses, and GPS-based updates (such as "Where are you?") to your contacts. These communications happen in real time, with no message history or location logs retained by the app or our servers.</p>
 
-          <h2>6. Data Retention</h2>
-          <p>We retain your personal information only for as long as necessary to provide the Service and fulfill the purposes described in this policy. When you delete your account, we will delete your personal data from our servers within 30 days, except where retention is required by law.</p>
-
-          <h2>7. Your Rights</h2>
-          <p>Depending on your jurisdiction, you may have the following rights regarding your personal data:</p>
+          <h2>7. Data Retention and Security</h2>
+          <p>IRVO is designed to retain as little user data as possible. No message history, detailed logs, or GPS tracking data are stored on our servers. The app retains only:</p>
           <ul>
-            <li><strong>Access</strong> -- request a copy of the personal data we hold about you.</li>
-            <li><strong>Correction</strong> -- request correction of inaccurate personal data.</li>
-            <li><strong>Deletion</strong> -- request deletion of your personal data (available in-app or by emailing us).</li>
-            <li><strong>Portability</strong> -- request a machine-readable copy of your data.</li>
-            <li><strong>Objection</strong> -- object to certain processing of your personal data.</li>
+            <li>The active user identifier, for core functionality.</li>
+            <li>The last known friend coordinate and calculated travel time, stored only locally on your device.</li>
           </ul>
-          <p>To exercise any of these rights, contact us at <a href="mailto:dato.co.technologies@gmail.com">dato.co.technologies@gmail.com</a>.</p>
+          <p>We use industry-standard security measures to safeguard any data handled within IRVO. While we strive to use commercially acceptable means of protection, please note that no method is 100% secure.</p>
 
-          <h2>8. Children's Privacy</h2>
-          <p>IRVO is not intended for children under the age of 13. We do not knowingly collect personal information from children under 13. If we become aware that we have collected data from a child under 13, we will take steps to delete that information promptly.</p>
+          <h2>8. Advertising Identifier Usage</h2>
+          <p>IRVO uses an advertising identifier (the <code>AD_ID</code> on Android, and the IDFA on iOS) to comply with the requirements of the platforms' advertising and analytics services. The identifier is used only for aggregated analytics and to help us understand how people use IRVO. This data is anonymous and is not linked to any identifiable information. IRVO does not use this identifier for targeted advertising or to track your activity outside the app.</p>
 
-          <h2>9. Third-Party Services</h2>
-          <p>IRVO uses the following third-party services:</p>
-          <ul>
-            <li><strong>Google Firebase</strong> -- authentication, database, cloud functions, push notifications, and analytics.</li>
-            <li><strong>Apple Push Notification Service (APNs)</strong> -- delivery of push notifications on iOS devices.</li>
-          </ul>
-          <p>Each of these services has its own privacy policy governing the use of your data. We encourage you to review their respective policies.</p>
+          <h2>9. Future Changes to Data Handling and User Settings</h2>
+          <p>Currently, IRVO does not offer privacy controls within the app beyond the permissions described above. As IRVO evolves, we may add further privacy features and settings, and this Privacy Policy will be updated accordingly to reflect any changes.</p>
 
-          <h2>10. Changes to This Policy</h2>
-          <p>We may update this Privacy Policy from time to time. We will notify you of any material changes by posting the new policy within the app and updating the "Last updated" date above. Your continued use of IRVO after any changes constitutes acceptance of the updated policy.</p>
+          <h2>10. Changes to This Privacy Policy</h2>
+          <p>We may update this Privacy Policy from time to time to reflect changes in our practices or for other operational, legal, or regulatory reasons. We encourage you to review this policy periodically to stay informed about how we protect your information.</p>
 
           <h2>11. Contact Us</h2>
-          <p>If you have questions or concerns about this Privacy Policy or our data practices, please contact us:</p>
+          <p>If you have any questions, feedback, or concerns about this Privacy Policy, please contact us:</p>
           <ul>
             <li><strong>Email:</strong> <a href="mailto:dato.co.technologies@gmail.com">dato.co.technologies@gmail.com</a></li>
-            <li><strong>App:</strong> IRVO (available on the App Store)</li>
+            <li><strong>App:</strong> IRVO (available on the App Store and Google Play)</li>
             <li><strong>Website:</strong> <a href="https://gtptech.github.io/irvo-landing/">https://gtptech.github.io/irvo-landing/</a></li>
           </ul>
         </div>
@@ -973,7 +963,7 @@
   </footer>
 
   <!-- ============================================================
-       JAVASCRIPT — Section nav highlighting
+       JAVASCRIPT: Section nav highlighting
   ============================================================ -->
   <script>
     // Highlight active section tab based on scroll position
