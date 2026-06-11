@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <!--
+    OG IMAGE REFERENCE FILE
+    ========================
+    Screenshot this page at exactly 1200 x 630 px to produce assets/og-image.png.
+
+    Recommended tools:
+      - Chrome DevTools  → device toolbar → custom 1200×630 → screenshot
+      - Puppeteer        → page.setViewport({width:1200,height:630}) → page.screenshot()
+      - Shot-scraper     → shot-scraper assets/og-image.html -w 1200 -h 630 -o assets/og-image.png
+
+    Output file: assets/og-image.png
+    Referenced by:
+      <meta property="og:image" content="https://gtptech.github.io/irvo-landing/assets/og-image.png" />
+      <meta name="twitter:image" content="https://gtptech.github.io/irvo-landing/assets/og-image.png" />
+  -->
+  <title>IRVO OG Image</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@900&family=Inter:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      width: 1200px;
+      height: 630px;
+      overflow: hidden;
+      font-family: 'Inter', -apple-system, sans-serif;
+      background: linear-gradient(135deg, #7B3FD4 0%, #9B59F5 55%, #B07EF8 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 28px;
+      position: relative;
+    }
+
+    /* Decorative blobs */
+    body::before {
+      content: '';
+      position: absolute;
+      top: -80px;
+      right: -60px;
+      width: 500px;
+      height: 500px;
+      background: radial-gradient(ellipse, rgba(255,255,255,0.10) 0%, transparent 70%);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+    body::after {
+      content: '';
+      position: absolute;
+      bottom: -100px;
+      left: -80px;
+      width: 420px;
+      height: 420px;
+      background: radial-gradient(ellipse, rgba(123,63,212,0.4) 0%, transparent 70%);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255,255,255,0.15);
+      color: rgba(255,255,255,0.90);
+      font-size: 16px;
+      font-weight: 700;
+      padding: 8px 20px;
+      border-radius: 9999px;
+      border: 1px solid rgba(255,255,255,0.25);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 0;
+      position: relative;
+      z-index: 1;
+    }
+
+    .logo-text {
+      font-family: 'Barlow Condensed', Impact, 'Arial Narrow', sans-serif;
+      font-weight: 900;
+      font-size: 140px;
+      color: white;
+      letter-spacing: -0.02em;
+      line-height: 1;
+    }
+
+    .logo-clock {
+      width: 110px;
+      height: 110px;
+      margin-bottom: 8px;
+    }
+
+    .tagline {
+      font-size: 32px;
+      font-weight: 400;
+      color: rgba(255,255,255,0.82);
+      letter-spacing: 0.01em;
+      position: relative;
+      z-index: 1;
+    }
+
+    .tagline strong {
+      font-weight: 700;
+      color: white;
+    }
+
+    .domain {
+      font-size: 20px;
+      color: rgba(255,255,255,0.50);
+      letter-spacing: 0.04em;
+      position: relative;
+      z-index: 1;
+    }
+  </style>
+</head>
+<body>
+
+  <span class="badge">Connect. Quick. Care.</span>
+
+  <div class="logo" role="img" aria-label="IRVO logo">
+    <span class="logo-text">IRV</span>
+    <!-- Clock-O mark -->
+    <svg class="logo-clock" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M 22.5 7.5 A 11 11 0 1 1 18.5 3.5" stroke="white" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+      <line x1="13" y1="13" x2="7.3" y2="9" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+      <line x1="13" y1="13" x2="20.8" y2="8.5" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+      <circle cx="13" cy="13" r="1.2" fill="white"/>
+    </svg>
+  </div>
+
+  <p class="tagline">Check in on the people <strong>you love.</strong></p>
+
+</body>
+</html>

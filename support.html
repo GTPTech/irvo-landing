@@ -1,0 +1,1012 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="IRVO Support & Privacy Policy — Get help with IRVO and learn how we protect your data." />
+  <title>IRVO — Support & Privacy Policy</title>
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://gtptech.github.io/irvo-landing/support.html" />
+
+  <!-- Favicons -->
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+  <link rel="apple-touch-icon" href="assets/icon.png" />
+
+  <!-- Theme color -->
+  <meta name="theme-color" content="#9B59F5" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://gtptech.github.io/irvo-landing/support.html" />
+  <meta property="og:title" content="IRVO — Support & Privacy Policy" />
+  <meta property="og:description" content="Get help with IRVO and learn how we protect your data." />
+  <meta property="og:image" content="https://gtptech.github.io/irvo-landing/assets/og-image.png" />
+  <meta property="og:site_name" content="IRVO" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;900&family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ============================================================
+       DESIGN TOKENS (matched to IRVO landing page)
+    ============================================================ */
+    :root {
+      --color-primary:            #9B59F5;
+      --color-primary-dark:       #7B3FD4;
+      --color-primary-light:      #B07EF8;
+      --color-accent:             #2ECC71;
+      --color-accent-dark:        #25A85C;
+      --color-bg:                 #FFFFFF;
+      --color-surface:            #F5F0FF;
+      --color-text-primary:       #1A1A2E;
+      --color-text-secondary:     #4A4A68;
+      --color-text-on-purple:     #FFFFFF;
+      --color-text-muted-purple:  rgba(255,255,255,0.82);
+      --color-border:             #E8E0FF;
+
+      --text-xs:   0.75rem;
+      --text-sm:   0.875rem;
+      --text-base: 1rem;
+      --text-lg:   1.125rem;
+      --text-xl:   1.25rem;
+      --text-2xl:  1.5rem;
+      --text-3xl:  2rem;
+      --text-4xl:  2.5rem;
+      --text-5xl:  clamp(2rem, 6vw, 3.5rem);
+
+      --space-1:   4px;
+      --space-2:   8px;
+      --space-3:   12px;
+      --space-4:   16px;
+      --space-6:   24px;
+      --space-8:   32px;
+      --space-12:  48px;
+      --space-16:  64px;
+      --space-20:  80px;
+      --space-24:  96px;
+
+      --radius-sm:   6px;
+      --radius-md:   12px;
+      --radius-lg:   20px;
+      --radius-xl:   28px;
+      --radius-full: 9999px;
+
+      --shadow-none: none;
+      --shadow-sm:   0 1px 3px rgba(0,0,0,0.08);
+      --shadow-md:   0 4px 16px rgba(155,89,245,0.18);
+      --shadow-lg:   0 8px 40px rgba(155,89,245,0.28);
+
+      --transition-fast:   150ms ease;
+      --transition-base:   250ms ease;
+      --transition-slow:   400ms ease;
+
+      --nav-height: 68px;
+      --max-content: 1140px;
+    }
+
+    /* ============================================================
+       RESET & BASE
+    ============================================================ */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: var(--text-base);
+      color: var(--color-text-primary);
+      background: var(--color-bg);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    img, svg { display: block; }
+    a { color: inherit; text-decoration: none; }
+    ul, ol { list-style: none; }
+
+    /* Skip link */
+    .skip-link {
+      position: absolute;
+      top: -100px;
+      left: var(--space-4);
+      background: var(--color-primary);
+      color: white;
+      padding: var(--space-2) var(--space-4);
+      border-radius: var(--radius-sm);
+      font-weight: 700;
+      font-size: var(--text-sm);
+      z-index: 9999;
+      transition: top var(--transition-fast);
+    }
+    .skip-link:focus {
+      top: var(--space-4);
+    }
+
+    /* ============================================================
+       LAYOUT
+    ============================================================ */
+    .container {
+      width: 100%;
+      max-width: var(--max-content);
+      margin: 0 auto;
+      padding: 0 var(--space-6);
+    }
+    @media (min-width: 768px) {
+      .container { padding: 0 var(--space-8); }
+    }
+
+    /* ============================================================
+       NAVIGATION
+    ============================================================ */
+    .nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      height: var(--nav-height);
+      display: flex;
+      align-items: center;
+      background: rgba(155, 89, 245, 0.95);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      box-shadow: 0 2px 16px rgba(0,0,0,0.15);
+    }
+
+    .nav__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+    }
+
+    .nav__logo {
+      display: flex;
+      align-items: center;
+      gap: var(--space-2);
+      font-weight: 900;
+      font-size: var(--text-xl);
+      color: white;
+      letter-spacing: -0.02em;
+      flex-shrink: 1;
+    }
+    .nav__logo-img {
+      height: 26px;
+      width: auto;
+      display: block;
+      max-width: 120px;
+      object-fit: contain;
+    }
+
+    .nav__back {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-2);
+      background: white;
+      color: var(--color-primary);
+      font-weight: 700;
+      font-size: var(--text-sm);
+      padding: var(--space-2) var(--space-4);
+      border-radius: var(--radius-full);
+      transition: background var(--transition-fast), color var(--transition-fast), transform var(--transition-fast);
+      border: none;
+      cursor: pointer;
+      min-height: 44px;
+      min-width: 44px;
+      flex-shrink: 0;
+    }
+    .nav__back:hover {
+      background: var(--color-surface);
+      color: var(--color-primary-dark);
+      transform: translateY(-1px);
+    }
+    .nav__back:focus-visible {
+      outline: 2px solid white;
+      outline-offset: 2px;
+    }
+    .nav__back:active {
+      transform: scale(0.97);
+    }
+
+    /* ============================================================
+       HERO (SUPPORT)
+    ============================================================ */
+    .hero {
+      background: linear-gradient(135deg, #7B3FD4 0%, #9B59F5 45%, #B07EF8 100%);
+      padding-top: var(--nav-height);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -20%;
+      right: -10%;
+      width: 60%;
+      height: 80%;
+      background: radial-gradient(ellipse, rgba(255,255,255,0.08) 0%, transparent 70%);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .hero__inner {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: var(--space-16) 0 var(--space-12);
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero__title {
+      font-family: 'Barlow Condensed', Impact, 'Arial Narrow', sans-serif;
+      font-weight: 900;
+      font-size: var(--text-5xl);
+      color: white;
+      text-transform: uppercase;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+      margin-bottom: var(--space-4);
+    }
+
+    .hero__subtitle {
+      font-size: var(--text-lg);
+      color: var(--color-text-muted-purple);
+      max-width: 560px;
+      line-height: 1.6;
+    }
+
+    /* ============================================================
+       SECTION NAVIGATION (TABS)
+    ============================================================ */
+    .section-nav {
+      display: flex;
+      justify-content: center;
+      gap: var(--space-2);
+      padding: var(--space-6) 0;
+      background: var(--color-surface);
+      border-bottom: 1px solid var(--color-border);
+      position: sticky;
+      top: var(--nav-height);
+      z-index: 50;
+    }
+
+    .section-nav__link {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-2);
+      padding: var(--space-2) var(--space-6);
+      border-radius: var(--radius-full);
+      font-weight: 600;
+      font-size: var(--text-sm);
+      color: var(--color-text-secondary);
+      transition: all var(--transition-fast);
+      min-height: 44px;
+    }
+    .section-nav__link:hover {
+      color: var(--color-primary);
+      background: white;
+    }
+    .section-nav__link:focus-visible {
+      outline: 2px solid var(--color-primary);
+      outline-offset: 2px;
+    }
+    .section-nav__link--active {
+      background: var(--color-primary);
+      color: white;
+    }
+    .section-nav__link--active:hover {
+      background: var(--color-primary-dark);
+      color: white;
+    }
+
+    /* ============================================================
+       SUPPORT SECTION
+    ============================================================ */
+    .support {
+      padding: var(--space-16) 0;
+    }
+
+    .support__header {
+      text-align: center;
+      margin-bottom: var(--space-12);
+    }
+
+    .section-label {
+      display: inline-block;
+      font-family: 'Barlow Condensed', Impact, 'Arial Narrow', sans-serif;
+      font-weight: 700;
+      font-size: var(--text-sm);
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--color-primary);
+      background: var(--color-surface);
+      padding: var(--space-1) var(--space-4);
+      border-radius: var(--radius-full);
+      margin-bottom: var(--space-4);
+    }
+
+    .section-title {
+      font-family: 'Barlow Condensed', Impact, 'Arial Narrow', sans-serif;
+      font-weight: 900;
+      font-size: var(--text-4xl);
+      color: var(--color-text-primary);
+      text-transform: uppercase;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+      margin-bottom: var(--space-4);
+    }
+
+    .section-subtitle {
+      font-size: var(--text-lg);
+      color: var(--color-text-secondary);
+      max-width: 520px;
+      margin: 0 auto;
+    }
+
+    /* Contact card */
+    .contact-card {
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-lg);
+      padding: var(--space-8);
+      text-align: center;
+      max-width: 480px;
+      margin: 0 auto var(--space-12);
+    }
+
+    .contact-card__icon {
+      width: 56px;
+      height: 56px;
+      background: var(--color-primary);
+      border-radius: var(--radius-md);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto var(--space-4);
+    }
+    .contact-card__icon svg {
+      width: 28px;
+      height: 28px;
+      color: white;
+    }
+
+    .contact-card__title {
+      font-weight: 700;
+      font-size: var(--text-xl);
+      margin-bottom: var(--space-2);
+    }
+
+    .contact-card__text {
+      font-size: var(--text-base);
+      color: var(--color-text-secondary);
+      margin-bottom: var(--space-4);
+    }
+
+    .contact-card__email {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-2);
+      background: var(--color-primary);
+      color: white;
+      font-weight: 700;
+      font-size: var(--text-base);
+      padding: var(--space-3) var(--space-6);
+      border-radius: var(--radius-full);
+      transition: background var(--transition-fast), transform var(--transition-fast);
+      min-height: 44px;
+    }
+    .contact-card__email:hover {
+      background: var(--color-primary-dark);
+      transform: translateY(-1px);
+    }
+    .contact-card__email:focus-visible {
+      outline: 2px solid var(--color-primary);
+      outline-offset: 2px;
+    }
+
+    /* FAQ */
+    .faq-list {
+      max-width: 720px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-3);
+    }
+
+    .faq-item {
+      background: var(--color-bg);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      transition: box-shadow var(--transition-fast);
+    }
+    .faq-item:hover {
+      box-shadow: var(--shadow-sm);
+    }
+
+    .faq-item__question {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-4);
+      padding: var(--space-4) var(--space-6);
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-family: inherit;
+      font-size: var(--text-base);
+      font-weight: 600;
+      color: var(--color-text-primary);
+      text-align: left;
+      min-height: 44px;
+      transition: color var(--transition-fast);
+    }
+    .faq-item__question:hover {
+      color: var(--color-primary);
+    }
+    .faq-item__question:focus-visible {
+      outline: 2px solid var(--color-primary);
+      outline-offset: -2px;
+      border-radius: var(--radius-md);
+    }
+
+    .faq-item__chevron {
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
+      transition: transform var(--transition-base);
+      color: var(--color-text-secondary);
+    }
+
+    .faq-item[open] .faq-item__chevron {
+      transform: rotate(180deg);
+    }
+
+    .faq-item__answer {
+      padding: 0 var(--space-6) var(--space-6);
+      font-size: var(--text-base);
+      color: var(--color-text-secondary);
+      line-height: 1.7;
+    }
+
+    /* ============================================================
+       PRIVACY POLICY SECTION
+    ============================================================ */
+    .privacy {
+      padding: var(--space-16) 0;
+      background: var(--color-surface);
+    }
+
+    .privacy__header {
+      text-align: center;
+      margin-bottom: var(--space-12);
+    }
+
+    .privacy__content {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--color-bg);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-lg);
+      padding: var(--space-8);
+      box-shadow: var(--shadow-sm);
+    }
+
+    @media (min-width: 768px) {
+      .privacy__content {
+        padding: var(--space-12);
+      }
+    }
+
+    .privacy__updated {
+      display: inline-block;
+      font-size: var(--text-sm);
+      color: var(--color-text-secondary);
+      background: var(--color-surface);
+      padding: var(--space-1) var(--space-3);
+      border-radius: var(--radius-sm);
+      margin-bottom: var(--space-8);
+    }
+
+    .privacy__content h2 {
+      font-family: 'Barlow Condensed', Impact, 'Arial Narrow', sans-serif;
+      font-weight: 700;
+      font-size: var(--text-2xl);
+      color: var(--color-text-primary);
+      text-transform: uppercase;
+      letter-spacing: -0.01em;
+      margin-top: var(--space-8);
+      margin-bottom: var(--space-3);
+      padding-bottom: var(--space-2);
+      border-bottom: 2px solid var(--color-border);
+    }
+    .privacy__content h2:first-of-type {
+      margin-top: 0;
+    }
+
+    .privacy__content h3 {
+      font-weight: 700;
+      font-size: var(--text-lg);
+      color: var(--color-text-primary);
+      margin-top: var(--space-6);
+      margin-bottom: var(--space-2);
+    }
+
+    .privacy__content p {
+      font-size: var(--text-base);
+      color: var(--color-text-secondary);
+      line-height: 1.7;
+      margin-bottom: var(--space-4);
+    }
+
+    .privacy__content ul {
+      list-style: disc;
+      padding-left: var(--space-6);
+      margin-bottom: var(--space-4);
+    }
+
+    .privacy__content ul li {
+      font-size: var(--text-base);
+      color: var(--color-text-secondary);
+      line-height: 1.7;
+      margin-bottom: var(--space-2);
+    }
+
+    .privacy__content a {
+      color: var(--color-primary);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      transition: color var(--transition-fast);
+    }
+    .privacy__content a:hover {
+      color: var(--color-primary-dark);
+    }
+    .privacy__content a:focus-visible {
+      outline: 2px solid var(--color-primary);
+      outline-offset: 2px;
+      border-radius: 2px;
+    }
+
+    .privacy__content strong {
+      color: var(--color-text-primary);
+      font-weight: 600;
+    }
+
+    /* ============================================================
+       FOOTER (exact match to landing page)
+    ============================================================ */
+    .footer {
+      background: var(--color-primary-dark);
+      padding: var(--space-12) 0;
+    }
+
+    .footer__inner {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: var(--space-6);
+      text-align: center;
+    }
+
+    @media (min-width: 768px) {
+      .footer__inner {
+        flex-direction: row;
+        justify-content: space-between;
+        text-align: left;
+      }
+    }
+
+    .footer__logo {
+      font-weight: 900;
+      font-size: var(--text-xl);
+      color: white;
+      display: flex;
+      align-items: center;
+      gap: var(--space-2);
+      letter-spacing: -0.02em;
+    }
+    .footer__logo-img {
+      height: 22px;
+      width: auto;
+      display: block;
+      max-width: 100px;
+      object-fit: contain;
+    }
+
+    .footer__links {
+      display: flex;
+      gap: var(--space-4);
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    @media (min-width: 768px) {
+      .footer__links { gap: var(--space-6); }
+    }
+
+    .footer__link {
+      font-size: var(--text-sm);
+      color: rgba(255,255,255,0.72);
+      transition: color var(--transition-fast);
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 0 var(--space-1);
+    }
+    .footer__link:hover { color: white; }
+    .footer__link:focus-visible {
+      outline: 2px solid white;
+      outline-offset: 2px;
+      border-radius: var(--radius-sm);
+    }
+
+    .footer__copy {
+      font-size: var(--text-xs);
+      color: rgba(255,255,255,0.45);
+    }
+
+    /* ============================================================
+       REDUCED MOTION
+    ============================================================ */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Skip link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ============================================================
+       NAVIGATION
+  ============================================================ -->
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <div class="nav__inner">
+        <a href="index.html" class="nav__logo" aria-label="IRVO home">
+          <img src="assets/logo-white.png" alt="IRVO" class="nav__logo-img" />
+        </a>
+        <a href="index.html" class="nav__back" aria-label="Back to home page">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M10 12L6 8L10 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          Back to Home
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+       HERO
+  ============================================================ -->
+  <header class="hero">
+    <div class="container">
+      <div class="hero__inner">
+        <h1 class="hero__title">Support & Privacy</h1>
+        <p class="hero__subtitle">Get help with IRVO or learn how we handle and protect your personal data.</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       SECTION NAVIGATION
+  ============================================================ -->
+  <div class="section-nav" role="tablist" aria-label="Page sections">
+    <a href="#support" class="section-nav__link section-nav__link--active" role="tab" aria-selected="true" id="tab-support">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+        <circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M6 6.5C6 5.67 6.67 5 7.5 5h1C9.33 5 10 5.67 10 6.5S9.33 8 8.5 8H8v1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        <circle cx="8" cy="11" r="0.75" fill="currentColor"/>
+      </svg>
+      Support
+    </a>
+    <a href="#privacy" class="section-nav__link" role="tab" aria-selected="false" id="tab-privacy">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+        <path d="M8 1.5L3 3.5V7.5C3 10.81 5.13 13.67 8 14.5C10.87 13.67 13 10.81 13 7.5V3.5L8 1.5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+        <path d="M6 8L7.5 9.5L10 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      Privacy Policy
+    </a>
+  </div>
+
+  <main id="main-content">
+
+    <!-- ============================================================
+         SUPPORT SECTION
+    ============================================================ -->
+    <section class="support" id="support" aria-labelledby="support-heading">
+      <div class="container">
+
+        <div class="support__header">
+          <span class="section-label">Help Center</span>
+          <h2 class="section-title" id="support-heading">How Can We Help?</h2>
+          <p class="section-subtitle">Have a question or need assistance? We are here for you.</p>
+        </div>
+
+        <!-- Contact card -->
+        <div class="contact-card">
+          <div class="contact-card__icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+              <path d="M4 7L14 15L24 7" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <rect x="3" y="5" width="22" height="18" rx="3" stroke="white" stroke-width="2"/>
+            </svg>
+          </div>
+          <h3 class="contact-card__title">Email Us</h3>
+          <p class="contact-card__text">Our team typically responds within 24 hours.</p>
+          <a href="mailto:dato.co.technologies@gmail.com" class="contact-card__email">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+              <path d="M3 5L9 10L15 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <rect x="2" y="3.5" width="14" height="11" rx="2" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+            dato.co.technologies@gmail.com
+          </a>
+        </div>
+
+        <!-- FAQ -->
+        <div class="faq-list" role="list" aria-label="Frequently asked questions">
+
+          <details class="faq-item" role="listitem">
+            <summary class="faq-item__question">
+              What is IRVO?
+              <svg class="faq-item__chevron" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </summary>
+            <div class="faq-item__answer">
+              <p>IRVO is a family check-in app that lets you stay connected with the people you love. With a single tap you can ask where a loved one is, share your estimated time of arrival, and receive notifications when someone checks in on you.</p>
+            </div>
+          </details>
+
+          <details class="faq-item" role="listitem">
+            <summary class="faq-item__question">
+              How do I add contacts?
+              <svg class="faq-item__chevron" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </summary>
+            <div class="faq-item__answer">
+              <p>Open IRVO and tap the "Add Contact" button on the main screen. You can invite contacts by phone number. Once they accept your invitation, you will be connected and can check in on each other.</p>
+            </div>
+          </details>
+
+          <details class="faq-item" role="listitem">
+            <summary class="faq-item__question">
+              Does IRVO track my location in the background?
+              <svg class="faq-item__chevron" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </summary>
+            <div class="faq-item__answer">
+              <p>No. IRVO only accesses your location when you actively choose to share it. We do not track your location in the background. Your privacy is our top priority.</p>
+            </div>
+          </details>
+
+          <details class="faq-item" role="listitem">
+            <summary class="faq-item__question">
+              How do I delete my account?
+              <svg class="faq-item__chevron" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </summary>
+            <div class="faq-item__answer">
+              <p>You can delete your account from within the app by going to Settings and tapping "Delete Account". This will permanently remove all your data from our servers. You can also email us at <a href="mailto:dato.co.technologies@gmail.com">dato.co.technologies@gmail.com</a> and we will process your request within 48 hours.</p>
+            </div>
+          </details>
+
+          <details class="faq-item" role="listitem">
+            <summary class="faq-item__question">
+              Is IRVO free to use?
+              <svg class="faq-item__chevron" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </summary>
+            <div class="faq-item__answer">
+              <p>Yes. IRVO is completely free to download and use. All core features, including check-ins, ETA sharing, and notifications, are available at no cost.</p>
+            </div>
+          </details>
+
+          <details class="faq-item" role="listitem">
+            <summary class="faq-item__question">
+              Which platforms does IRVO support?
+              <svg class="faq-item__chevron" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </summary>
+            <div class="faq-item__answer">
+              <p>IRVO is currently available on iOS via the App Store. Android support is on our roadmap.</p>
+            </div>
+          </details>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         PRIVACY POLICY SECTION
+    ============================================================ -->
+    <section class="privacy" id="privacy" aria-labelledby="privacy-heading">
+      <div class="container">
+
+        <div class="privacy__header">
+          <span class="section-label">Legal</span>
+          <h2 class="section-title" id="privacy-heading">Privacy Policy</h2>
+          <p class="section-subtitle">How IRVO collects, uses, and protects your personal information.</p>
+        </div>
+
+        <div class="privacy__content">
+          <p class="privacy__updated"><strong>Last updated:</strong> March 26, 2026</p>
+
+          <h2>1. Introduction</h2>
+          <p>GTP Labs ("we", "our", or "us") operates the IRVO mobile application (the "Service"). This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our Service.</p>
+          <p>By using IRVO, you agree to the collection and use of information in accordance with this policy. If you do not agree, please do not use the Service.</p>
+
+          <h2>2. Information We Collect</h2>
+
+          <h3>Information you provide</h3>
+          <ul>
+            <li><strong>Account information</strong> -- your name, phone number, and profile photo when you create an account.</li>
+            <li><strong>Contacts</strong> -- phone numbers of people you choose to connect with through IRVO.</li>
+            <li><strong>Messages and check-ins</strong> -- the content of check-in requests and responses you send through the app.</li>
+          </ul>
+
+          <h3>Information collected automatically</h3>
+          <ul>
+            <li><strong>Location data</strong> -- your device location, only when you actively choose to share it with a contact. We do not collect background location data.</li>
+            <li><strong>Device information</strong> -- device type, operating system version, and unique device identifiers for push notification delivery.</li>
+            <li><strong>Usage data</strong> -- anonymous analytics about how you interact with the app (e.g. feature usage, session duration) to help us improve the Service.</li>
+          </ul>
+
+          <h2>3. How We Use Your Information</h2>
+          <p>We use the information we collect to:</p>
+          <ul>
+            <li>Provide, operate, and maintain the IRVO Service</li>
+            <li>Facilitate check-ins, ETA sharing, and location sharing between connected contacts</li>
+            <li>Send push notifications related to check-in requests and responses</li>
+            <li>Improve, personalize, and expand the Service</li>
+            <li>Communicate with you for customer support and updates</li>
+            <li>Detect and prevent fraud or technical issues</li>
+          </ul>
+
+          <h2>4. Sharing Your Information</h2>
+          <p>We do not sell your personal information. We may share your information only in the following circumstances:</p>
+          <ul>
+            <li><strong>With your connected contacts</strong> -- your name, profile photo, and location (when you choose to share it) are visible to contacts you have accepted in IRVO.</li>
+            <li><strong>Service providers</strong> -- we use third-party services (such as Firebase by Google) to operate our infrastructure. These providers are bound by confidentiality agreements and only process data as necessary to provide their services.</li>
+            <li><strong>Legal requirements</strong> -- we may disclose your information if required to do so by law or in response to valid legal requests by public authorities.</li>
+          </ul>
+
+          <h2>5. Data Storage and Security</h2>
+          <p>Your data is stored on secure servers provided by Google Firebase. We implement industry-standard security measures including encryption in transit (TLS) and at rest to protect your personal information.</p>
+          <p>While we strive to use commercially acceptable means to protect your data, no method of transmission over the Internet or method of electronic storage is 100% secure. We cannot guarantee absolute security.</p>
+
+          <h2>6. Data Retention</h2>
+          <p>We retain your personal information only for as long as necessary to provide the Service and fulfill the purposes described in this policy. When you delete your account, we will delete your personal data from our servers within 30 days, except where retention is required by law.</p>
+
+          <h2>7. Your Rights</h2>
+          <p>Depending on your jurisdiction, you may have the following rights regarding your personal data:</p>
+          <ul>
+            <li><strong>Access</strong> -- request a copy of the personal data we hold about you.</li>
+            <li><strong>Correction</strong> -- request correction of inaccurate personal data.</li>
+            <li><strong>Deletion</strong> -- request deletion of your personal data (available in-app or by emailing us).</li>
+            <li><strong>Portability</strong> -- request a machine-readable copy of your data.</li>
+            <li><strong>Objection</strong> -- object to certain processing of your personal data.</li>
+          </ul>
+          <p>To exercise any of these rights, contact us at <a href="mailto:dato.co.technologies@gmail.com">dato.co.technologies@gmail.com</a>.</p>
+
+          <h2>8. Children's Privacy</h2>
+          <p>IRVO is not intended for children under the age of 13. We do not knowingly collect personal information from children under 13. If we become aware that we have collected data from a child under 13, we will take steps to delete that information promptly.</p>
+
+          <h2>9. Third-Party Services</h2>
+          <p>IRVO uses the following third-party services:</p>
+          <ul>
+            <li><strong>Google Firebase</strong> -- authentication, database, cloud functions, push notifications, and analytics.</li>
+            <li><strong>Apple Push Notification Service (APNs)</strong> -- delivery of push notifications on iOS devices.</li>
+          </ul>
+          <p>Each of these services has its own privacy policy governing the use of your data. We encourage you to review their respective policies.</p>
+
+          <h2>10. Changes to This Policy</h2>
+          <p>We may update this Privacy Policy from time to time. We will notify you of any material changes by posting the new policy within the app and updating the "Last updated" date above. Your continued use of IRVO after any changes constitutes acceptance of the updated policy.</p>
+
+          <h2>11. Contact Us</h2>
+          <p>If you have questions or concerns about this Privacy Policy or our data practices, please contact us:</p>
+          <ul>
+            <li><strong>Email:</strong> <a href="mailto:dato.co.technologies@gmail.com">dato.co.technologies@gmail.com</a></li>
+            <li><strong>App:</strong> IRVO (available on the App Store)</li>
+            <li><strong>Website:</strong> <a href="https://gtptech.github.io/irvo-landing/">https://gtptech.github.io/irvo-landing/</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER (exact match to IRVO landing page)
+  ============================================================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__inner">
+
+        <!-- Logo -->
+        <div class="footer__logo" aria-label="IRVO">
+          <img src="assets/logo-white.png" alt="IRVO" class="footer__logo-img" />
+        </div>
+
+        <!-- Links -->
+        <nav aria-label="Footer navigation">
+          <ul class="footer__links" role="list">
+            <li><a href="#privacy" class="footer__link">Privacy Policy</a></li>
+            <li><a href="#support" class="footer__link">Support</a></li>
+            <li><a href="mailto:dato.co.technologies@gmail.com" class="footer__link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <!-- Copyright -->
+        <p class="footer__copy">
+          &copy; 2025 IRVO. All rights reserved.
+        </p>
+
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       JAVASCRIPT — Section nav highlighting
+  ============================================================ -->
+  <script>
+    // Highlight active section tab based on scroll position
+    (function () {
+      var tabs = document.querySelectorAll('.section-nav__link');
+      var sections = [
+        { id: 'support', tab: document.getElementById('tab-support') },
+        { id: 'privacy', tab: document.getElementById('tab-privacy') }
+      ];
+
+      function updateActive() {
+        var scrollY = window.scrollY + 200;
+        var active = sections[0];
+        for (var i = 0; i < sections.length; i++) {
+          var el = document.getElementById(sections[i].id);
+          if (el && el.offsetTop <= scrollY) {
+            active = sections[i];
+          }
+        }
+        tabs.forEach(function (t) {
+          t.classList.remove('section-nav__link--active');
+          t.setAttribute('aria-selected', 'false');
+        });
+        if (active && active.tab) {
+          active.tab.classList.add('section-nav__link--active');
+          active.tab.setAttribute('aria-selected', 'true');
+        }
+      }
+
+      window.addEventListener('scroll', updateActive, { passive: true });
+      updateActive();
+    })();
+  </script>
+
+</body>
+</html>
